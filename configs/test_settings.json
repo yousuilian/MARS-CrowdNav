@@ -1,0 +1,53 @@
+{
+  "source": "Supplied GenSafe-Nav Ours_GST saved scene settings",
+  "default_episodes": 250,
+  "settings": {
+    "env": {
+      "randomize_attributes": true,
+      "time_limit": 50,
+      "time_step": 0.25,
+      "test_size": 500
+    },
+    "sim": {
+      "circle_radius": 8.485281374238571,
+      "arena_size": 6,
+      "human_num": 20,
+      "human_num_range": 0,
+      "predict_steps": 5,
+      "predict_method": "inferred"
+    },
+    "robot": {
+      "visible": false,
+      "radius": 0.3,
+      "v_pref": 1,
+      "FOV": 2,
+      "sensor_range": 5
+    },
+    "humans": {
+      "policy": "orca",
+      "radius": 0.3,
+      "v_pref": 1,
+      "FOV": 2.0,
+      "random_goal_changing": true,
+      "goal_change_chance": 0.5,
+      "end_goal_changing": true,
+      "end_goal_change_chance": 1.0,
+      "random_radii": false,
+      "random_v_pref": false
+    },
+    "action_space": {
+      "kinematics": "holonomic"
+    },
+    "orca": {
+      "neighbor_dist": 10,
+      "safety_space": 0.15,
+      "time_horizon": 5,
+      "time_horizon_obst": 5
+    },
+    "sf": {
+      "A": 2.0,
+      "B": 1,
+      "KI": 1
+    }
+  }
+}

@@ -1,0 +1,9 @@
+2026-11-25 02:29:14,301 INFO: Robot=selfAttn_merge_srnn; pedestrians=orca; model=MARS; episodes=250; seed=42
+2026-11-25 02:29:14,318 INFO: human number: 20
+2026-11-25 02:29:14,318 INFO: Randomize human's radius and preferred speed
+2026-11-25 02:29:14,318 INFO: Circle width: 8.485281374238571
+2026-11-25 02:29:14,318 INFO: robot FOV 6.283185
+2026-11-25 02:29:14,318 INFO: humans FOV 6.283185
+2026-11-25 02:51:57,592 INFO: Testing success rate: 0.9720, collision rate: 0.0280, timeout rate: 0.0000, nav time: 20.5381, path length (v2): 20.3084, average intrusion ratio: 1.9494%, average minimal distance during intrusions: 0.4524
+2026-11-25 02:51:57,592 INFO: Collision cases: 4 8 25 26 122 123 150
+2026-11-25 02:51:57,592 INFO: Timeout cases:
